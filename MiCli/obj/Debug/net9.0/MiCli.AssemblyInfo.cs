@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiCli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1cee3f4aa37f8bb153cbcecace2c0d5e5f9dc945")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b8a65e02ab1934d7af6e4264987f4fafdc1968c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiCli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiCli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
